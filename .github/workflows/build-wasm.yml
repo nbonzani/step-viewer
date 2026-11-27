@@ -19,6 +19,7 @@ jobs:
       - run: bash wasm/build.sh
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: occt-import-js-patched
           path: wasm/out/
           if-no-files-found: error
